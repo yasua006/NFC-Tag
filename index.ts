@@ -29,8 +29,10 @@ let json: ELEVER_INFO = {
 ]
 }
 
+// litt http sikkerhet
 app.use(
   helmet({
+    // grunn: default er av
     crossOriginEmbedderPolicy: true,
     // grunn: personvern
     xDnsPrefetchControl: { allow: true },
