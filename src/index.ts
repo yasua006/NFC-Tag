@@ -41,6 +41,9 @@ app.use(
 
 app.use(express.json()); // gjor json til JSON API
 
+// vis frontend filer
+app.use(express.static('public'));
+
 // hent json data og vise det
 app.get('/api', (req: any, res: any) => {
     res.json(json); // bruk json

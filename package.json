@@ -7,6 +7,6 @@
     "typescript": "^5.9.3"
   },
   "scripts": {
-    "s": "node index.ts"
+    "s": "node src/index.ts"
   }
 }
